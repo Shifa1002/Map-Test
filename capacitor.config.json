@@ -1,0 +1,6 @@
+{
+  "appId": "com.shifa.maptest",
+  "appName": "Map Test",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
